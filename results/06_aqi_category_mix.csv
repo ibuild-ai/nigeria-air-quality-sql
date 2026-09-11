@@ -1,0 +1,6 @@
+city,days,pct_good,pct_moderate,pct_sensitive_groups,pct_unhealthy_or_worse
+Abuja,459,0.0,44.4,41.0,14.6
+Lagos,680,2.5,63.1,26.8,7.6
+Benin City,535,0.0,60.0,35.7,4.3
+Osogbo,593,0.7,78.8,18.2,2.4
+Anyigba,449,52.8,43.4,3.8,0.0

@@ -1,0 +1,6 @@
+rank,city,setting,mean_pm25,x_who_annual,pct_days_over_who,worst_day_pm25
+1,Abuja,Urban,39.4,7.9,99.1,86.4
+2,Benin City,Urban,34.1,6.8,99.4,79.7
+3,Lagos,Urban,31.2,6.2,84.4,116.0
+4,Osogbo,Urban,27.0,5.4,90.7,76.5
+5,Anyigba,Rural,11.5,2.3,21.8,45.5

@@ -1,0 +1,6 @@
+city,setting,hours_expected,hours_with_pm25,pct_complete,valid_days
+Lagos,Urban,17520,16524,94.3,680
+Osogbo,Urban,17520,14964,85.4,593
+Benin City,Urban,17520,13517,77.2,535
+Abuja,Urban,17520,12495,71.3,459
+Anyigba,Rural,17520,11676,66.6,449

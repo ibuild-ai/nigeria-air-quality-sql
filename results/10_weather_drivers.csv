@@ -1,0 +1,5 @@
+wind,days,pm25_dry_days,pm25_humid_days,pm25_all_days
+1 Calm (<1 m/s),37,,30.8,30.8
+2 Light (1-2 m/s),1482,55.3,30.0,30.9
+3 Moderate (2-3 m/s),877,52.6,24.6,26.0
+4 Breezy (3+ m/s),320,49.5,20.6,28.3
