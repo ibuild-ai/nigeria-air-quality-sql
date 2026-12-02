@@ -82,4 +82,4 @@ Or open `air_quality.db` in DB Browser for SQLite, DBeaver or VS Code and run an
 - PurpleAir readings are low-cost sensor data, not regulatory-grade measurements.
 
 ---
-Abduljaleel AbdulSamad · [Portfolio](https://ibuild-ai.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ibuild-ai)
+Abduljaleel AbdulSamad · [Portfolio](https://ibuild-ai.github.io/data-portfolio/) · [LinkedIn](https://www.linkedin.com/in/ibuild-ai)
