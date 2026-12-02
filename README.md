@@ -13,7 +13,7 @@ Four cities (Abuja, Lagos, Benin City, Osogbo) are compared against a rural cont
 - **Lagos went 83 days in a row above the WHO limit** (February to April 2022). *(Q7)*
 - **Dry air matters more than wind.** At every wind speed, days with humidity below 60% carry roughly twice the PM2.5 of humid days, which is the Harmattan dust signal. *(Q10)*
 
-**Full results, with every query and its output: [RESULTS.md](RESULTS.md)**
+🗣️ **[Findings briefing (PDF)](deck/Air_Quality_Briefing.pdf)** · [PowerPoint](deck/Air_Quality_Briefing.pptx) · **Every query and its output: [RESULTS.md](RESULTS.md)**
 
 ## Data model
 
